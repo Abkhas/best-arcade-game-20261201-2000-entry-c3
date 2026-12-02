@@ -1,0 +1,29 @@
+{
+  "shots": {
+    "cover": {
+      "file": "shots/01-cover.jpg",
+      "bytes": 117503,
+      "sha256": "00ef9abe07a2c9605351d9f1ba2f3aadaf9b8c0ed2d286bd1a94da76b4da8fe1"
+    },
+    "pick": {
+      "file": "shots/02-pick.jpg",
+      "bytes": 88249,
+      "sha256": "7ee2431cd626bf76c3de5b006144cae4ff4f9135e0099e74c8128dbac6adf677"
+    },
+    "gameover": {
+      "file": "shots/03-gameover.jpg",
+      "bytes": 94538,
+      "sha256": "1f6f849110f2babb3fbec276aa8109323c7b1aee6ea9c1493fd8b48992e13029"
+    },
+    "nova": {
+      "file": "shots/04-nova.jpg",
+      "bytes": 123983,
+      "sha256": "d2e2633e65a1d1c10ac8de19ba3566e6286c98ec015898fdbc2ea998b40c691c"
+    }
+  },
+  "coverIdentical": true,
+  "coverHashes": [
+    "00ef9abe07a2c9605351d9f1ba2f3aadaf9b8c0ed2d286bd1a94da76b4da8fe1",
+    "00ef9abe07a2c9605351d9f1ba2f3aadaf9b8c0ed2d286bd1a94da76b4da8fe1"
+  ]
+}
